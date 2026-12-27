@@ -7,14 +7,13 @@
 #include <string.h>
 #include <stdlib.h>
 #include <math.h>
-
 #include "secrets.h"
 
 // ==================================================
-// MQTT CONFIGURATION
+// WIFI / MQTT CONFIGURATION
 // ==================================================
 
-
+Imported from secrets
 
 // ==================================================
 // DISPLAY CONFIGURATION
