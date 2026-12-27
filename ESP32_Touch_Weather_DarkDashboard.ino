@@ -14,11 +14,7 @@
 // MQTT CONFIGURATION
 // ==================================================
 
-const char* MQTT_SERVER = "192.168.7.117";
-const uint16_t MQTT_PORT = 1883;
 
-const char* TOPIC_WEATHER = "geek/shtc3/state";
-const char* TOPIC_PRESSURE = "mountoval/smallroom/pressionBMP280";
 
 // ==================================================
 // DISPLAY CONFIGURATION
